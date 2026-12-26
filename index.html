@@ -1,12 +1,48 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" class="dark scroll-smooth">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Shape UP</title>
+    <title>ShapeUP — Modern Fitness, Workouts &amp; Nutrition by Santhosh Kumar</title>
+    <meta
+      name="description"
+      content="Transform your body and mindset with ShapeUP. Structured 4-day workout plans, interactive BMI/TDEE/1RM calculators, high-protein nutrition guides, and transformation tracking."
+    />
+    <meta name="theme-color" content="#09090b" />
+    <meta property="og:title" content="ShapeUP — Modern Fitness & Transformation Platform" />
+    <meta
+      property="og:description"
+      content="Structured strength workouts, smart fitness calculators, Veg & Non-Veg meal plans, and real progress tracking—built for lasting results."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;0,800;1,700&family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <!-- Restore clean SPA routes redirected from 404.html on GitHub Pages -->
+    <script type="text/javascript">
+      (function (l) {
+        if (l.search[1] === '/') {
+          var decoded = l.search
+            .slice(1)
+            .split('&')
+            .map(function (s) {
+              return s.replace(/~and~/g, '&');
+            })
+            .join('?');
+          window.history.replaceState(
+            null,
+            null,
+            l.pathname.slice(0, -1) + decoded + l.hash
+          );
+        }
+      })(window.location);
+    </script>
   </head>
-  <body>
+  <body class="bg-zinc-950 text-zinc-100 antialiased selection:bg-orange-500/30 selection:text-orange-200">
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
